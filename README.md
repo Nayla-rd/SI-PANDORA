@@ -1,2 +1,2 @@
-# apotek-stok-obat
-Aplikasi web manajemen stok obat dan transaksi apotek (Project Semester PABW)
+# SI-PANDORA
+Sistem Informasi Pengelolaan Donor Darah (Project Semester PABW)
